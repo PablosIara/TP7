@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="estilo/style.css" media="screen">
+    <title>ProA</title>
+</head>
+<body>
+    <header>
+        <img src="img/logo.png" class="logo">
+        <h1 class="titulo">Escuela Experimental ProA Técnica San Francisco Córdoba</h1>
+    </header>
+    <nav>
+        <button class="link" onclick="cambiarpagina(1)">INICIO</button>
+        <button class="link" onclick="cambiarpagina(2)">NOTAS</button>
+        <button class="link" onclick="cambiarpagina(3)">REGISTRO</button>
+    </nav>
+    <main>
+        <form class="contenedor">
+                <div class="notas">
+                    <label for="n1">Nota 1: </label>
+                    <input id="cuadrado" type="number" >
+                    <br>
+                    <br>
+                    <label for="n2">Nota 2:</label>
+                    <input id="cuadrado" type="number">
+                    <br>
+                    <br>
+                    <label for="n3">Nota 3:</label>
+                    <input id="cuadrado" type="number">
+                </div>
+        </form>
+        <button type="reset" class="boton">ENVIAR</button>
+    </main>
+    <footer>
+        <P><u><i>Diseño del sitio realizado por:</i></u> Iara Pablos</P>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

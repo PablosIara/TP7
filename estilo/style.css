@@ -1,0 +1,112 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+header{
+    background:#0d47a1;
+    color:white;
+    display:flex;
+    align-items:center;
+    padding:15px;
+}
+
+.logo{
+    width:70px;
+    margin-right:15px;
+}
+
+.titulo{
+    text-align:center;
+    font-size:25px;
+}
+
+nav{
+    background:#1976d2;
+    text-align:center;
+    padding:12px;
+}
+
+.link{
+    color: #0d47a1;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+}
+
+.link:hover{
+    color:rgb(0, 247, 255);
+}
+
+.contenedor{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+
+.tarjeta{
+    background:white;
+    border:1px solid #ccc;
+    border-radius:10px;
+    padding:15px;
+    margin:15px 0;
+    text-align:center;
+}
+
+.icono{
+    width:300px;
+}
+
+.iconoG{
+    width:500px;
+    max-width:100%;
+}
+
+.medio{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+}
+
+.abajo{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+}
+
+.notas{
+    background:white;
+    width:300px;
+    margin:auto;
+    padding:20px;
+    border-radius:10px;
+}
+
+#cuadrado{
+    width:100%;
+    padding:5px;
+}
+
+.boton{
+    display:block;
+    margin:20px auto;
+    padding:10px 25px;
+    background:#0d47a1;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+footer a{
+    color:white;
+}
